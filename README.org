@@ -1,25 +1,21 @@
 * hel-vterm
 
-The Hel extension that integrates it with [[https://github.com/akermu/emacs-libvterm][Vterm]] terminal emulator.
+A [[https://github.com/anuvyklack/hel][Hel]] extension that integrates Hel with the [[https://github.com/akermu/emacs-libvterm][vterm]] terminal emulator.
 
-** Enable
-#+begin_src emacs-lisp
-(with-eval-after-load 'vterm
-  (require 'hel-vterm))
-#+end_src
+** Install
 
-Using ~use-package~:
 #+begin_src emacs-lisp
 (use-package hel-vterm
+  :vc (:url "https://github.com/anuvyklack/hel-vterm.git" :rev "main")
   :after vterm)
 #+end_src
 
 ** Usage
 
-This extension replaces Vterm's ~vterm-copy-mode~ (=C-c C-t=) with Hel. ~vterm~ starts
+This extension replaces vterm's ~vterm-copy-mode~ (=C-c C-t=) with Hel. ~vterm~ starts
 with Hel enabled: =i= — switch to Insert state, =Esc= — switch to Normal state.
-=C-c C-t= disables it — all keys are passed inside terminal now. Consequent
-=C-c C-t= switches Hel on.
+=C-c C-t= disables it — all keys are passed to the terminal. A subsequent
+=C-c C-t= re-enables Hel.
 
 *** Key bindings
 
