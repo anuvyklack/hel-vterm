@@ -13,7 +13,7 @@
 ;;; Code:
 
 (eval-when-compile (require 'hel-macros))
-(require 'hel-common)
+(require 'hel-lib)
 (require 'hel-multiple-cursors-core)
 (require 'hel-core)
 (require 'vterm)
